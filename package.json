@@ -1,0 +1,16 @@
+{
+    "name": "lab07-root",
+    "version": "1.0.0",
+    "description": "Root workspace for Lab 07",
+    "scripts": {
+        "install:server": "cd exercise-1/myapp && npm install",
+        "install:client": "cd exercise-2/my-app && npm install",
+        "postinstall": "npm run install:server && npm run install:client",
+        "dev:server": "cd exercise-1/myapp && npm start",
+        "dev:client": "cd exercise-2/my-app && npm start",
+        "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\""
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
